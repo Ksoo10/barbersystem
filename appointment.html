@@ -3,120 +3,210 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Appointment Page</title>
+    <title>Confirmation Page</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main>
+    <main class="test__color">
+      <section id="hero">
+        <aside class="quick-links" aria-labelledby="quick-links-heading">
+          <h2 id="quick-links-heading">Helpful Links</h2>
+          <nav aria-label="Post-booking quick links">
+            <ul>
+              <li>
+                <a href="/index.html">Back to Casta's Chair Home</a>
+              </li>
+              <li>
+                <a href="/services.html">View Services &amp; Pricing</a>
+              </li>
+              <li>
+                <a href="/faq.html">Read Booking &amp; Prep FAQ</a>
+              </li>
+            </ul>
+          </nav>
+        </aside>
+      </section>
       <section>
-        <div class="service__panel">
-          <div class="panel__wrapper">
-            <h3 class="font__large primary__color">Book Your Chair Time</h3>
-            <h3>
-              Select your service, pick an available date, and lock in a time
-              slot.
-            </h3>
-          </div>
-
-          <span class="font__large primary__color">Choose a Service</span>
-          <div class="panel__item">
-            <h3>Regular Haircut</h3>
-            <span class="bold font__medium">$30</span>
-            <button class="primary__button service-btn">Select</button>
-          </div>
-          <div class="panel__item">
-            <h3>Kids Haircut</h3>
-            <span class="bold font__medium">$30</span>
-            <button class="primary__button service-btn">Select</button>
-          </div>
-          <div class="panel__item">
-            <h3>Senior Cut</h3>
-            <span class="bold font__medium">$30</span>
-            <button class="primary__button service-btn">Select</button>
-          </div>
-          <div class="panel__item">
-            <h3>Haircut with Beard Trim</h3>
-            <span class="bold font__medium">$30</span>
-            <button class="primary__button service-btn">Select</button>
-          </div>
-
-          <span class="font__large primary__color"
-            >Select Appointment Time</span
-          >
-          <div class="tab__panel">
-            <div class="tabs">
-              <button class="tab" data-tab="monday">Monday</button>
-              <button class="tab" data-tab="tuesday">Tuesday</button>
-              <button class="tab" data-tab="wednesday">Wednesday</button>
-              <button class="tab" data-tab="thursday">Thursday</button>
-              <button class="tab" data-tab="friday">Friday</button>
-              <button class="tab" data-tab="saturday">Saturday</button>
-              <button class="tab" data-tab="sunday">Sunday</button>
-            </div>
-            <div class="tab__content" id="monday">
-              <h3>Monday</h3>
-              <div class="tab__wrapper">
-                <button class="primary__button">1:00 PM</button>
-                <button class="primary__button">2:00 PM</button>
-                <button class="primary__button">3:00 PM</button>
+        <div class="container-fluid">
+          <div class="container__flexwrap">
+            <div class="panel__medium">
+              <h2>Today's Schedule</h2>
+              <hr />
+              <div class="panel__block">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
+              </div>
+              <hr />
+              <div class="panel__block">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
+              </div>
+              <hr />
+              <div class="panel__block">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
+              </div>
+              <hr />
+              <div class="panel__block">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
+              </div>
+              <hr />
+              <div class="panel__block">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
+              </div>
+              <hr />
+              <div class="panel__block">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
               </div>
             </div>
-            <div class="tab__content" id="tuesday">
-              <h3>Tuesday</h3>
-              <div class="tab__wrapper">
-                <button class="primary__button">1:00 PM</button>
-                <button class="primary__button">2:00 PM</button>
-                <button class="primary__button">3:00 PM</button>
+            <div class="panel__medium">
+              <h2>Today's Schedule</h2>
+              <hr />
+              <div class="panel__block">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
               </div>
-            </div>
-            <div class="tab__content" id="wednesday">
-              <h3>Wednesday</h3>
-              <div class="tab__wrapper">
-                <button class="primary__button">1:00 PM</button>
-                <button class="primary__button">2:00 PM</button>
-                <button class="primary__button">3:00 PM</button>
+              <hr />
+              <div class="panel__block">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
               </div>
-            </div>
-            <div class="tab__content" id="thursday">
-              <h3>Thursday</h3>
-              <div class="tab__wrapper">
-                <button class="primary__button">1:00 PM</button>
-                <button class="primary__button">2:00 PM</button>
-                <button class="primary__button">3:00 PM</button>
+              <hr />
+              <div class="panel__block">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
               </div>
-            </div>
-
-            <div class="tab__content" id="friday">
-              <h3>Friday</h3>
-              <div class="tab__wrapper">
-                <button class="primary__button">1:00 PM</button>
-                <button class="primary__button">2:00 PM</button>
-                <button class="primary__button">3:00 PM</button>
+              <hr />
+              <div class="panel__block">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
               </div>
-            </div>
-
-            <div class="tab__content" id="saturday">
-              <h3>Saturday</h3>
-              <div class="tab__wrapper">
-                <button class="primary__button">1:00 PM</button>
-                <button class="primary__button">2:00 PM</button>
-                <button class="primary__button">3:00 PM</button>
+              <hr />
+              <div class="panel__block">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
               </div>
-            </div>
-
-            <!-- Sunday -->
-            <div class="tab__content" id="sunday">
-              <h3>Sunday</h3>
-              <div class="tab__wrapper">
-                <button class="primary__button">1:00 PM</button>
-                <button class="primary__button">2:00 PM</button>
-                <button class="primary__button">3:00 PM</button>
+              <hr />
+              <div class="panel__block">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </section>
+      <section>
+        <div class="container">
+          <div class="panel__large">
+            <div class="panel__header">
+              <h2 class="primary__color">Today's Schedule</h2>
+            </div>
+            <div class="panel__inline">
+              <span id="servicetime" class="primary__color">9:00AM</span>
+              <div class="panel__group">
+                <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                <span id="service" class="small">Fade + Beard Trim</span>
+              </div>
+            </div>
+            <hr />
+            <div class="panel__container">
+              <div class="panel__holder">
+                <h4>Monday, 23</h4>
+                <span>3 Bookings</span>
+              </div>
+              <div class="panel__inline">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
+              </div>
+            </div>
+            <hr />
+            <div class="panel__container">
+              <div class="panel__holder">
+                <h4>Monday, 23</h4>
+                <span>3 Bookings</span>
+              </div>
+              <div class="panel__inline">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
+              </div>
+            </div>
+            <hr />
+            <div class="panel__container">
+              <div class="panel__holder">
+                <h4>Monday, 23</h4>
+                <span>3 Bookings</span>
+              </div>
+              <div class="panel__inline">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
+              </div>
+            </div>
+            <hr />
+            <div class="panel__container">
+              <div class="panel__holder">
+                <h4>Monday, 23</h4>
+                <span>3 Bookings</span>
+              </div>
+              <div class="panel__inline">
+                <span id="servicetime" class="primary__color">9:00AM</span>
+                <div class="panel__group">
+                  <span id="client" class="bold">Kristiaan Soo-Hong</span>
+                  <span id="service" class="small">Fade + Beard Trim</span>
+                </div>
+              </div>
+            </div>
+            <hr />
+          </div>
+        </div>
+      </section>
     </main>
   </body>
-  <script src="index.js" defer></script>
 </html>
